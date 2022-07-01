@@ -10,7 +10,7 @@ model.updatedIssues = { [weak self] issues in
 }
 ```
 
-### Alamofire에서 메인큐가 아닌 다른큐에서 돌아갈 수 있게끔 바꾸기
+## Alamofire에서 메인큐가 아닌 다른큐에서 돌아갈 수 있게끔 바꾸기
 
 **Alamofire** 를 사용하면 기본적으로 `메인 큐`에서 작업을 돌리기 때문에, API를 통해 받아온 데이터를 화면에 업데이트 할때 메인큐로 바꿀 필요가 없다. 
 
