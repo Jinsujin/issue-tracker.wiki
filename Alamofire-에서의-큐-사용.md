@@ -33,6 +33,10 @@ let globalThread = DispatchQueue.global(qos: .default)
 }
 ```
 
+- API 를 글로벌 스레드로 돌렸는데, 응답받은 값을 화면 업데이트에 사용하면 아래 이미지와 같은 에러가 발생한다
+    
+    ![스크린샷 2022-06-23 오후 11.01.24.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9f45dbaf-03a2-4b61-acc6-25d323861646/스크린샷_2022-06-23_오후_11.01.24.png)
+
 ## 결론
 
 Alamofire 에서 자체적으로 메인 큐에서 돌리고 있다 ⇒ 뷰에 데이터를 넣을떄 메인큐로 처리할 필요없다.
