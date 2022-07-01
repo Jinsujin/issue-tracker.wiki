@@ -1,5 +1,8 @@
 ## 문제 정의
 
+![Container를사용해ViewController만드는흐름](https://user-images.githubusercontent.com/12508578/176846670-6bfe723a-8430-40ad-8aae-9ae9c8ca1c16.png)
+
+
 - ViewController 가 DIContainer 에게 화면 이동을 요청하기 위해서, DIContainer 인스턴스를 가지고 있는 AppDelegate 에게 접근할 필요가 있었다.
 - AppDelegate 는 앱이 시작하고 끝날때까지 계속해서 살아있는 객체이므로, AppDelegate 에 직접 접근하는 것은 위험할 수 있다.
 
