@@ -4,7 +4,7 @@
 ex) 사용자 token
 > 
 
-### **Dependency Container 의 목적**
+## Dependency Container 의 목적
 
 **1. 인스턴스를 하나만 생성해서 관리하기:** 
 
