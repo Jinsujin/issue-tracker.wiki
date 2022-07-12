@@ -10,6 +10,8 @@
 - 새로운 구조와 기술에 도전하기
 
 ## 🔹 기술적으로 한 도전들
-- Coordinator
+- GitHub OAuth 적용
+- Container 사용하기
 - Delegate로 모델과 뷰 바인딩
 - Alamofire와 Snapkit 사용해 보기
+- Coordinator 패턴 적용하기
