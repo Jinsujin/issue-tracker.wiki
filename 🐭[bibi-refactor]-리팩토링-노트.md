@@ -13,8 +13,7 @@ Environment란 의존성을 관리하는 객체이다.
 
 ## 사용 배경
 
-> [[관련 PR](https://github.com/codesquad-members-2022/issue-tracker/pull/243)](https://github.com/codesquad-members-2022/issue-tracker/pull/243)
-> 
+> [관련 PR](https://github.com/codesquad-members-2022/issue-tracker/pull/243)
 
 ![https://user-images.githubusercontent.com/67407678/197100314-5ea903e8-53b9-453d-84e3-650fa3903a3d.png](https://user-images.githubusercontent.com/67407678/197100314-5ea903e8-53b9-453d-84e3-650fa3903a3d.png)
 
