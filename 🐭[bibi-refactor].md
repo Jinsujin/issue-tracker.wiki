@@ -1,1 +1,0 @@
-bibi/refactor 브랜치 개발 내용 설명을 위한 Wiki 사이드바입니다.
