@@ -1,4 +1,3 @@
-# 🐭[bibi refactor] Sequence Diagram
 
 ## 1. GitHub OAuth 로그인
 
