@@ -223,6 +223,3 @@ struct ContainerEnvironment {
     - **“객체가 정말 필요한 것이 무엇인지 생각해 보고, 꼭 필요한 것만 넣어 주기”** 를 명심해야겠다.
 - 함수를 변수처럼 사용하는 연습을 직접적으로 할 수 있어서 좋았다.
 
-
-# DIContainer
-# Coordinator
