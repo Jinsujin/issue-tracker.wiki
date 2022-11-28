@@ -1,8 +1,8 @@
 ## 참고한 문서
 
-[[The ultimate guide to Timer](https://www.hackingwithswift.com/articles/117/the-ultimate-guide-to-timer)](https://www.hackingwithswift.com/articles/117/the-ultimate-guide-to-timer)
+[The ultimate guide to Timer](https://www.hackingwithswift.com/articles/117/the-ultimate-guide-to-timer)
 
-[[Apple Developer Documentation](https://developer.apple.com/documentation/foundation/timer)](https://developer.apple.com/documentation/foundation/timer)
+[Apple Developer Documentation](https://developer.apple.com/documentation/foundation/timer)
 
 [Why would a `scheduledTimer` fire properly when setup outside a block, but not within a block?](https://stackoverflow.com/questions/38164120/why-would-a-scheduledtimer-fire-properly-when-setup-outside-a-block-but-not-w/38164203#38164203)
 
